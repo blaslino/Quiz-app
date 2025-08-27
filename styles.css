@@ -1,0 +1,118 @@
+body{
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: rgba(196, 182, 182, 0.6);
+}
+
+h1{
+font-size: 3.5em;
+margin-top: 10px;
+}
+
+#question{
+  align-items: center;
+  text-align: center;
+  margin-top: 30px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 3em;
+}
+
+.quiz-container{
+  border: 20px solid black;
+  padding: 20px;
+  border-radius: 10px;
+   margin: 40px auto;   
+}
+
+button {
+  text-align: center;
+  align-items: center;
+  font-family: "Inter", sans-serif;
+  font-weight: bold;
+height: auto;
+color: black;
+font-size: 2em;
+border: 3px solid black;
+padding: 10px;
+border-radius: 10px;
+cursor: pointer;
+ display: block;
+ width: 100%; 
+  max-width: 450px;
+  margin: 20px auto; 
+}
+
+button:hover {
+transform: translateY(-2px);
+box-shadow: 4px 4px 0px 0px black;
+}
+
+button:active {
+ transform: translateY(1px);
+ box-shadow: 1px 1px 0px black;
+}
+
+#next-btn {
+  position:fixed;
+  right: 120px;
+  font-size: 2em;
+  color: black;
+  margin-top: 2em;
+width: 20%; 
+  max-width: 200px;
+} 
+
+.correct {
+    background-color: green; 
+    color: white;
+    font-weight: bold;
+}
+
+.incorrect {
+    background-color: red; 
+    color: white;
+    font-weight: bold;
+}
+
+.option-btn.disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.correct-result{
+  align-items: center;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+height: auto;
+color: green;
+font-weight: bold;
+font-size: 2em;
+margin-top: 80px;
+}
+
+.incorrect-result{
+  align-items: center;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+height: auto;
+color: red;
+font-weight: bold;
+font-size: 2em;
+margin-top: 80px;
+}
+
+h2{
+  align-items: center;
+  text-align: center;
+  margin-top: 60px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 3em;
+}
+
+.restart-btn:hover{
+   background-color: #f0f0f0;
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.6)
+}
